@@ -81,7 +81,7 @@ For non-Node projects, equivalent `make` targets (`make security`, `make securit
 
 Findings can be excepted, but every exception must be explicit, reviewed, and time-limited — finding ID, tool, affected target, reason, risk owner, expiration date, compensating control, and ticket link. No permanent exceptions; none may exceed 90 days without reapproval. Confirmed valid secrets and authorization bypasses can never be excepted. See [`spec.md` §12](./spec.md).
 
-Duplication (jscpd) and coverage thresholds are a fleet floor, not a target. Projects stricter than the floor keep their numbers, and projects below it record a dated exception and ratchet upward. See [`spec.md` §29](./spec.md).
+Duplication (jscpd) and coverage thresholds are a fleet floor, not a target. Projects stricter than the floor keep their numbers, and projects below it record a dated exception and ratchet upward. See [`spec.md` §29](./spec.md). The floor ships as [`@afixt/quality-config`](https://github.com/AFixt/quality-config), which is private to AFixt.
 
 ## Adoption checklist
 
