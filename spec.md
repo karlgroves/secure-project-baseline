@@ -605,6 +605,8 @@ Fail on exposed stack trace.
 
 Runs daily or weekly.
 
+Runner: for the AFixt fleet, the dependency, secret and static analysis scans run on the Mac launchd dispatcher (`fleet-security`). It scans the least recently scanned repositories first, because a Mac that is off misses its scheduled time. It does not run the container, ZAP, Nuclei or testssl.sh scans.
+
 Required checks:
 
 ```text
