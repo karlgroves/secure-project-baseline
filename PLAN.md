@@ -20,9 +20,9 @@ and as a published `@afixt/quality-config` package.
       threshold 1, minTokens 50, tests and generated code ignored; coverage
       lines 80, statements 80, branches 70, functions 75. Done by
       AFixt/quality-config#1, merged 2026-12-02.
-- [ ] `npm view @afixt/quality-config version` returns a version. Karl
-      publishes it.
-- [ ] spec §29 links to the package by name.
+- [x] `npm view @afixt/quality-config version` returns a version. Karl
+      published 0.1.0 on 2026-12-19.
+- [x] spec §29 links to the package by name.
 - [ ] #1 closed by a merged PR that says "Closes #1".
 - [ ] Every merged PR has a `/pr-review` verdict recorded at its head SHA.
 
@@ -38,10 +38,8 @@ Nothing outside this list is required for Done.
 - measured: AFixt/quality-config#1 merged 2026-12-02. It holds §29's
   `quality-thresholds.json` pinned to the spec by a test, jest, vitest and
   jscpd presets, and the `afixt-quality-floor` checker.
-- measured: #1 stays open until the package is published and §29 links it
-  (#1 comment, 2026-12-02).
-- measured: `npm view @afixt/quality-config` returned 404 on 2026-11-28. npm
-  auth was logged out (E401) on 2026-12-02, so the package is not published.
+- measured: `npm view @afixt/quality-config version` returned 0.1.0 on
+  2026-12-24. §29 and the README link the package.
 - measured: this repo tracks only LICENSE, README.md and spec.md. No
   package.json, tests or CI.
 
@@ -112,3 +110,5 @@ No decision is open. Publishing is Karl's step (Milestone 1).
   2026-12-02 and AFixt/quality-config#1 merged, so the create-package row is
   done. The DoD now names §29's `quality-thresholds.json`. Removed a
   machine-local branch note.
+- 2026-12-24: Ticked the publish and §29 link lines, and replaced the current
+  state lines that said the package was not published.

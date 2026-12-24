@@ -1487,6 +1487,8 @@ Automated scanners are useful, but the highest-risk web application security fai
 
 This section sets one fleet-wide floor for duplication and coverage checks, in the same way §11 sets default security thresholds. It replaces per-repository numbers that drifted without a decision.
 
+The floor ships as the npm package `@afixt/quality-config` (first published as 0.1.0), from [AFixt/quality-config](https://github.com/AFixt/quality-config). The package and its repository are private to AFixt.
+
 The package must include `quality/config/quality-thresholds.json`:
 
 ```json
